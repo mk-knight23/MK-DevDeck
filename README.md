@@ -11,7 +11,7 @@ An AI-engineering & developer-tools portfolio — **agentic AI, multi-LLM routin
 
 ## About
 
-I'm **Kazi Musharraf** (also known as **Musharraf Ateeque Kazi**, `mk-knight23`, and *MK Knight*) — an India-based AI engineer and AI-native full-stack developer. This is my **AI Engineer & Developer Tools** portfolio, one of five discipline-specific sites that also rotate hourly at the root domain **[mkazi.live](https://mkazi.live)** via [MK Router](https://github.com/mk-knight23/mkazi-time-router).
+I'm **Kazi Musharraf** (also known as **Musharraf Ateeque Kazi**, `mk-knight23`, and *MK Knight*) — an India-based AI engineer and AI-native full-stack developer. This is my **AI Engineer & Developer Tools** portfolio, the primary portfolio published at **[mkazi.live](https://mkazi.live)**. Four further discipline-specific portfolios live on their own subdomains.
 
 ## Professional identity
 
@@ -20,7 +20,7 @@ I'm **Kazi Musharraf** (also known as **Musharraf Ateeque Kazi**, `mk-knight23`,
 - **Official website:** https://mkazi.live
 - **Developer tools portfolio:** https://devtools.mkazi.live
 - **GitHub:** https://github.com/mk-knight23
-- **Search aliases:** Kazi Musharraf, Kazi Musharraf, Musharraf Ateeque Kazi, MK Knight, mk-knight23
+- **Search aliases:** Kazi Musharraf, Musharraf Ateeque Kazi, MK Knight, mk-knight23
 
 ## Tech stack
 
@@ -28,7 +28,7 @@ Python · TypeScript · LLM routing · AI agents · RAG · SaaS automation
 
 ## The MK Portfolio Network
 
-Five discipline-specific portfolios, cross-linked and served both on their own branded subdomains and — rotating every hour (IST) — at [mkazi.live](https://mkazi.live):
+Five discipline-specific portfolios, cross-linked and served on their own branded subdomains. [mkazi.live](https://mkazi.live) publishes the AI Engineer & Developer Tools portfolio shown below.
 
 | Discipline | Live Site | Repository |
 |---|---|---|
@@ -37,7 +37,7 @@ Five discipline-specific portfolios, cross-linked and served both on their own b
 | Full-Stack Developer | **[fullstack.mkazi.live](https://fullstack.mkazi.live)** | [`MK-StackFolio`](https://github.com/mk-knight23/MK-StackFolio) |
 | AI Engineer & Dev Tools | **[devtools.mkazi.live](https://devtools.mkazi.live)** | [`MK-DevDeck`](https://github.com/mk-knight23/MK-DevDeck) ← *this repo* |
 | AI Frontend Engineer | **[ai.mkazi.live](https://ai.mkazi.live)** | [`MK-NeuroFolio`](https://github.com/mk-knight23/MK-NeuroFolio) |
-| All five, rotating hourly | **[mkazi.live](https://mkazi.live)** | [`mkazi-time-router`](https://github.com/mk-knight23/mkazi-time-router) |
+| Primary portfolio | **[mkazi.live](https://mkazi.live)** | [`mkazi-time-router`](https://github.com/mk-knight23/mkazi-time-router) |
 
 ## Develop
 
