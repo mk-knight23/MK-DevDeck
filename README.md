@@ -1,3 +1,5 @@
+![MK-DevDeck — project banner](assets/banner.svg)
+
 # AI Engineer & Developer Tools Portfolio — Kazi Musharraf (MK Knight)
 
 An AI-engineering & developer-tools portfolio — **agentic AI, multi-LLM routing, RAG and SaaS automation** — in a terminal/brutalist, motion-driven showcase.
@@ -105,3 +107,8 @@ Inspired by the Awesome GitHub Profile README directory; [source-by-source revie
 ## Agent access
 
 The portfolio now links a public [agent guide](https://devtools.mkazi.live/agents), canonical [JSON evidence](https://mkazi.live/api/portfolio), [OpenAPI](https://mkazi.live/openapi.json), and a [read-only MCP server](https://mkazi.live/mcp). Tools expose public profile/project evidence and prepare unsent discussion outlines. See the guide for connection instructions and limitations. AI search inclusion and ranking are not guaranteed.
+
+
+## Preview
+
+![MK-DevDeck live screenshot](assets/screenshots/MK-DevDeck.png)
