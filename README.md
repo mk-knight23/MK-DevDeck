@@ -45,8 +45,8 @@ Five discipline-specific portfolios, cross-linked and served on their own brande
 
 ```bash
 npm install
-npm run dev      # local dev
-npm run build    # production build -> dist/
+npm run build    # copies index.html, style.css and public/ into dist/
+npm test         # node:test suite
 ```
 
 ## Media
